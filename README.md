@@ -1,3 +1,7 @@
+[🇬🇧 English](README.md) | [🇷🇺 Русский](README.ru.md)
+
+---
+
 # iQOO Z9 (Chinese Version) - Stock Partition Dumps
 
 Welcome! This repository contains clean, stock partition dumps from a Chinese variant of the **iQOO Z9**.

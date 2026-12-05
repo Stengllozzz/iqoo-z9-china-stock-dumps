@@ -21,3 +21,8 @@ All files (boot, dtbo, vbmeta, uefi, and the split `super.img`) are available in
 ## ⚠️ Important Notice
 * **NOT** included: `userdata`, `persist`, and `modem` partitions. These contain personal data, unique IMEI, and MAC addresses, and are excluded for privacy and security reasons.
 * **WARNING:** Do not flash these images onto a different model or firmware version. Use them at your own risk. The author is not responsible for bricked devices.
+
+## 💬 Found an issue?
+If you find any problems with the dumps or have questions, feel free to reach out:
+* **Telegram:** [@Stengllozzz](https://t.me/Stengllozzz)
+* **Discord:** `stengllozzz`
